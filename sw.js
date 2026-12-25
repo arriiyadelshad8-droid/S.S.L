@@ -4,7 +4,7 @@ const ASSETS = [
   './index.html',
   './manifest.json',
   './assets/styles.css',
-  './assets/school-hero.svg',
+  './assets/school-hero.png',
   './assets/icon.svg',
   './assets/icon-192.png',
   './assets/icon-512.png',
