@@ -393,7 +393,7 @@ p { margin: 0; }
 /* ------------------------------- صفحه اصلی ------------------------------- */
 
 .hero { position: relative; min-height: 680px; display: flex; flex-direction: column; overflow: hidden; border-bottom: 1px solid var(--line); }
-.hero-bg { position: absolute; inset: 0; background: url('school-hero.svg') center 52% / cover no-repeat; }
+.hero-bg { position: absolute; inset: 0; background: url('school-hero.png') center 52% / cover no-repeat; }
 .hero-bg::after {
   content: ''; position: absolute; inset: 0;
   background: linear-gradient(180deg, rgba(5, 11, 21, 0.16) 0%, rgba(5, 11, 21, 0.5) 42%, rgba(7, 13, 24, 0.9) 82%, var(--bg) 100%);
